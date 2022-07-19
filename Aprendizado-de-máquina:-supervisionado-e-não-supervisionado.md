@@ -9,7 +9,7 @@ A aprendizagem supervisionada é um modelo onde é fornecido um conjunto de dado
 
 Este método só funcionará se você tiver um humano para ajudá-lo a configurar o rótulo. Ou seja, na "classificação" deve haver um conjunto de dados previamente configurado com os rótulos já classificados.
 
-## Não Supervisionado
+## Aprendizagem não Supervisionado
 
 O aprendizado não supervisionado possui dados não rotulados que o algoritmo deve tentar entender por conta própria. A máquina agrupa as coisas de acordo com semelhanças, encontrando estruturas e padrões ocultos em dados não rotulados.
 
