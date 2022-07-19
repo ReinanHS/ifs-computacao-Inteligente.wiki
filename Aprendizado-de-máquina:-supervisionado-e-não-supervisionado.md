@@ -21,9 +21,7 @@ Caraterísticas:
   - Formas e diferenças.
 - Não existe caminho certo ou errado.
 - Não há resultados, apenas uma análise pura dos dados.
-
-Não tem a necessidade de uma supervisão humana.
-
+- Não tem a necessidade de uma supervisão humana.
 
 ## Referencias
 
