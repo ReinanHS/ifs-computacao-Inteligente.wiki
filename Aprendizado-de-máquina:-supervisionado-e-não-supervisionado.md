@@ -23,3 +23,11 @@ Caraterísticas:
 - Não há resultados, apenas uma análise pura dos dados.
 
 Não tem a necessidade de uma supervisão humana.
+
+
+## Referencias
+
+- https://www.tibco.com/pt-br/reference-center/what-is-unsupervised-learning
+- https://youtu.be/KhrZYz-7uYQ
+- https://medium.com/opensanca/aprendizagem-de-maquina-supervisionada-ou-n%C3%A3o-supervisionada-7d01f78cd80a
+- https://didatica.tech/aprendizado-supervisionado-ou-nao-supervisionado/
