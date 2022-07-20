@@ -29,6 +29,13 @@ O aprendizado não supervisionado possui dados não rotulados que o algoritmo de
 
 **Clusterização**: Clusterizar nada mais é do que agrupar. Logo, o objetivo desse tipo de algoritmo é agrupar dados semelhantes. 
 
+Os clusters buscam determinar muito bem onde um agrupamento começa e onde termina. A principal característica é que os conjuntos são diferentes entre si, mas têm elementos com algum aspecto em comum — como a proximidade no gráfico.
+
+![data-science](https://blog.somostera.com/hs-fs/hubfs/Blog_free_images/input-output-data-science.png?width=724&name=input-output-data-science.png)
+
+Fonte da imagem: [Somostera](https://blog.somostera.com/data-science/clusteriza%C3%A7%C3%A3o-de-dados)
+
+
 Por exemplo:
 
 - Fotos que contêm a mesma pessoa, similar ao que ocorre no Google Fotos.
@@ -59,3 +66,4 @@ Por exemplo:
 - https://youtu.be/KhrZYz-7uYQ
 - https://medium.com/opensanca/aprendizagem-de-maquina-supervisionada-ou-n%C3%A3o-supervisionada-7d01f78cd80a
 - https://didatica.tech/aprendizado-supervisionado-ou-nao-supervisionado/
+- https://blog.somostera.com/data-science/clusteriza%C3%A7%C3%A3o-de-dados
