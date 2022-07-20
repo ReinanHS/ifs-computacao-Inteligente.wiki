@@ -11,9 +11,11 @@ Este método só funcionará se você tiver um humano para ajudá-lo a configura
 
 ## Aprendizagem não Supervisionado
 
+### Definição
+
 O aprendizado não supervisionado possui dados não rotulados que o algoritmo deve tentar entender por conta própria. A máquina agrupa as coisas de acordo com semelhanças, encontrando estruturas e padrões ocultos em dados não rotulados.
 
-Caraterísticas:
+### Caraterísticas:
 
 - Agrupamento de padrões.
   - Cores.
@@ -22,6 +24,34 @@ Caraterísticas:
 - Não existe caminho certo ou errado.
 - Não há resultados, apenas uma análise pura dos dados.
 - Não tem a necessidade de uma supervisão humana.
+
+### Principais tipos de algoritmos e técnicas de aprendizado não supervisionado
+
+**Clusterização**: Clusterizar nada mais é do que agrupar. Logo, o objetivo desse tipo de algoritmo é agrupar dados semelhantes. 
+
+Por exemplo:
+
+- Fotos que contêm a mesma pessoa, similar ao que ocorre no Google Fotos.
+- Consumidores que possuem o mesmo perfil
+
+### Onde pode ser utilizado
+
+1. Detecção de anomalias (petróleo no mar).
+1. Segmentação de imagens. (Google imagens)
+1. Análise de redes sociais.
+1. Segmentação de clientes.
+
+### Vantagens
+
+- Menor complexidade.
+- Ocorre em tempo real.
+- Muitas vezes, é mais fácil obter dados não rotulados.
+
+### Desvantagens
+
+- Menos precisão dos dados.
+- Você não pode ser muito específico.
+- Os resultados da análise não podem ser determinados.
 
 ## Referencias
 
