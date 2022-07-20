@@ -35,6 +35,11 @@ Os clusters buscam determinar muito bem onde um agrupamento começa e onde termi
 
 Fonte da imagem: [Somostera](https://blog.somostera.com/data-science/clusteriza%C3%A7%C3%A3o-de-dados)
 
+### K-means
+
+Uma das técnicas mais famosos de aprendizagem não supervisionado é o K-means. Esse método de clusterização particiona objetos de dados em k-grupos. O agrupamento é feito por meio do cálculo da distância entre os objetos, de forma que cada elemento pertence ao grupo mais próximo da média da sua centroide, ou seja, mais similar a ele.
+
+![image](https://user-images.githubusercontent.com/28494067/179872227-e4477ec0-e818-4a50-a0fa-73d42b0268d1.png)
 
 Por exemplo:
 
